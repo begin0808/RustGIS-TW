@@ -33,7 +33,7 @@ RustGIS 是一套免費、開放原始碼的地理資訊系統（GIS），打開
 | [10. 地形分析](https://begin0808.github.io/RustGIS-TW/tutorials/10-terrain/) | 玉山一帶的數值地形模型、暈渲、坡度 |
 | [11. 3D 地形](https://begin0808.github.io/RustGIS-TW/tutorials/11-3d-terrain/) | 立體地形、傾斜與旋轉、高度誇大、地形剖塊圖、立體航照 |
 | [12. 時間滑桿](https://begin0808.github.io/RustGIS-TW/tutorials/12-time-slider/) | 臺灣十年來的地震、比例型符號、依年和月播放 |
-| [13. 模型建置器](https://begin0808.github.io/RustGIS-TW/tutorials/13-model-builder/) | 把環域分析串成流程，換個縣市就能重複使用 |
+| [13. 模型設計器](https://begin0808.github.io/RustGIS-TW/tutorials/13-model-builder/) | 把環域分析串成流程，換個縣市就能重複使用 |
 | [14. Python 套件](https://begin0808.github.io/RustGIS-TW/tutorials/14-python/) | 在 Google Colab 用 Python 一次分析 22 個縣市（[筆記本](docs/notebooks/14-python.ipynb)） |
 
 ### 參考資料

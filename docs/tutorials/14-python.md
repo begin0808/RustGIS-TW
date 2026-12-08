@@ -1,6 +1,6 @@
 # 14. Python 套件：一次分析 22 個縣市
 
-[第 5 課](05-buffer.md)和[第 13 課](13-model-builder.md)都在問「臺北市周圍 10 公里內有哪些縣市」。如果要把 **22 個縣市都問一遍**呢？用滑鼠要做 22 次，用模型建置器也要改 22 次條件。
+[第 5 課](05-buffer.md)和[第 13 課](13-model-builder.md)都在問「臺北市周圍 10 公里內有哪些縣市」。如果要把 **22 個縣市都問一遍**呢？用滑鼠要做 22 次，用模型設計器也要改 22 次條件。
 
 這一課改用 **Python** 寫程式：RustGIS 有官方的 Python 套件 `rustgis`，網頁版裡的工具都能用程式呼叫。只要寫一個**迴圈**，不到一秒就能把 22 個縣市全部算完，最後畫成地圖、存成表格。
 
@@ -128,7 +128,7 @@ print(len(names), "個縣市：", names)
 | `s.run_tool("selectByLocation", ...)` | 依位置選取 |
 | `county.to_geojson(selected=True)` | 打開屬性表，只看選取的圖徵 |
 
-`buffer`、`selectByLocation` 是工具的英文代號，參數名稱（`input`、`distance`、`select`）和模型建置器裡的設定一一對應。
+`buffer`、`selectByLocation` 是工具的英文代號，參數名稱（`input`、`distance`、`select`）和模型設計器裡的設定一一對應。
 
 下一格把環域畫成半透明的紅色，畫面移到環域範圍：
 

@@ -78,7 +78,7 @@ RustGIS 的繁體中文介面依國家教育研究院樂詞網的「地理資訊
 | 匯入 | Import |
 | 匯出 | Export |
 | 時間滑桿 | Time Slider |
-| 模型建置器 | ModelBuilder |
+| 模型設計器 | Model Designer（舊稱 ModelBuilder） |
 | 簡化 | Simplify |
 
 <p id="glossary-empty" class="rgtw-filter-empty" hidden></p>

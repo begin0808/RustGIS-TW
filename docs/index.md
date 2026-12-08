@@ -45,7 +45,7 @@
 | **屬性表與查詢** | 查看、排序、篩選資料；依屬性或位置選取；用運算式計算新欄位 | [第 3 課](tutorials/03-attribute-table.md)、[第 7 課](tutorials/07-choropleth.md) |
 | **符號與標註** | 單一符號、唯一值、分級設色（7 種分級法，也可以手動設定級距）；加上文字標註 | [第 4 課](tutorials/04-symbols-labels.md)、[第 7 課](tutorials/07-choropleth.md) |
 | **空間分析** | 環域、融合、裁切、交集、範圍內彙總、連結欄位，還有 1,000 多個進階工具 | [第 5 課](tutorials/05-buffer.md)、[第 8 課](tutorials/08-points.md) |
-| **模型建置器** | 把好幾個分析工具連成流程圖，按一次就全部跑完，換個條件就能重複使用 | [第 13 課](tutorials/13-model-builder.md) |
+| **模型設計器** | 把好幾個分析工具連成流程圖，按一次就全部跑完，換個條件就能重複使用 | [第 13 課](tutorials/13-model-builder.md) |
 | **Python 套件** | 用程式呼叫 RustGIS 的工具，一次處理大量資料；在 Google Colab 上執行，不用安裝 | [第 14 課](tutorials/14-python.md) |
 | **網格與地形** | 數值地形模型的分層設色、暈渲、坡度、坡向；立體地形、高度誇大、地形剖塊圖 | [第 10 課](tutorials/10-terrain.md)、[第 11 課](tutorials/11-3d-terrain.md) |
 | **時間滑桿** | 讓有日期的資料隨時間播放，看出事件在什麼時候、哪裡發生 | [第 12 課](tutorials/12-time-slider.md) |
@@ -109,7 +109,7 @@ RustGIS 的特色是**網頁版和桌面版是同一套程式**：在學校用�
 
 - **[進階教學](tutorials/advanced.md)**
 
-    人口密度圖、捷運出入口統計、國土測繪中心電子地圖、玉山地形分析、3D 立體地形、地震時間滑桿、模型建置器、Python 批次分析。
+    人口密度圖、捷運出入口統計、國土測繪中心電子地圖、玉山地形分析、3D 立體地形、地震時間滑桿、模型設計器、Python 批次分析。
 
 - **[臺灣範例資料](data/index.md)**
 
