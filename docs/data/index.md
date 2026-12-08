@@ -14,12 +14,14 @@
 
 縣市界線、鄉鎮市區界線的檔案放在內政部的 TGOS 平臺，**只開放臺灣的網路連線**，在臺灣以外下載會失敗（403 Forbidden）。所以本站備份了撰寫教學時的 1140318 版，只保留 Shapefile 的必要檔案；[第 14 課](../tutorials/14-python.md)的 Colab 筆記本也是從這裡下載。要最新版本，請在臺灣到政府資料開放平臺下載。
 
-## 點位資料
+## 點位與路線資料
 
 | 資料 | 提供機關 | 格式 | 用在 | 來源 |
 |---|---|---|---|---|
 | 臺北捷運車站出入口座標 | 臺北大眾捷運股份有限公司 | CSV（Big5，需轉 UTF-8） | 第 8 課 | [政府資料開放平臺 128428](https://data.gov.tw/dataset/128428) |
 | 臺灣附近的地震（2016～2025 年，規模 4.5 以上，789 筆） | 美國地質調查所（USGS） | CSV（UTF-8） | 第 12 課 | [本站範例檔](files/taiwan-earthquakes-2016-2025.csv)，整理自 [USGS 地震目錄](https://earthquake.usgs.gov/earthquakes/search/)（公共領域） |
+| 玉山主峰步道（塔塔加登山口 → 排雲山莊 → 玉山主峰） | OpenStreetMap 貢獻者 | GeoJSON（線） | 第 15 課 | [本站範例檔](files/yushan-trail.geojson)，整理自 [OpenStreetMap](https://www.openstreetmap.org/copyright)（ODbL） |
+| 玉山一帶的 7 個地點（登山口、山峰、山屋、祝山觀日出平台） | OpenStreetMap 貢獻者 | GeoJSON（點） | 第 15 課 | [本站範例檔](files/yushan-places.geojson)，整理自 [OpenStreetMap](https://www.openstreetmap.org/copyright)（ODbL） |
 
 ## 統計資料
 
@@ -33,7 +35,7 @@
 
 | 資料 | 提供機關 | 說明 | 用在 | 來源 |
 |---|---|---|---|---|
-| 玉山—阿里山 20 公尺 DTM（本站裁切） | 內政部 | GeoTIFF，2.3 MB，EPSG:3826 | 第 10、11 課 | [下載範例檔](files/yushan-alishan-dtm20m.tif) |
+| 玉山—阿里山 20 公尺 DTM（本站裁切） | 內政部 | GeoTIFF，2.3 MB，EPSG:3826 | 第 10、11、15 課 | [下載範例檔](files/yushan-alishan-dtm20m.tif) |
 | 20 公尺網格數值地形模型（全臺） | 內政部 | 每 20 公尺一個高程值 | 自行練習 | [政府資料開放平臺 35430](https://data.gov.tw/dataset/35430) |
 
 全臺資料集提供的是一份 CSV 下載清單，裡面有兩種檔案：

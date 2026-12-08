@@ -1,0 +1,103 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "塔塔加登山口",
+    "elev": 2610
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.89997,
+     23.47575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "玉山前峰",
+    "elev": 3239
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.91766,
+     23.47558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "玉山西峰",
+    "elev": 3518
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.93373,
+     23.47187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "排雲山莊",
+    "elev": 3402
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.94968,
+     23.46656
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "玉山主峰",
+    "elev": 3952
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.95727,
+     23.46999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "玉山北峰",
+    "elev": 3858
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9595,
+     23.48757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "祝山觀日出平台",
+    "elev": 2451
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.82366,
+     23.51036
+    ]
+   }
+  }
+ ]
+}

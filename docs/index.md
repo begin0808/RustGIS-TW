@@ -47,7 +47,7 @@
 | **空間分析** | 環域、融合、裁切、交集、範圍內彙總、連結欄位，還有 1,000 多個進階工具 | [第 5 課](tutorials/05-buffer.md)、[第 8 課](tutorials/08-points.md) |
 | **模型設計器** | 把好幾個分析工具連成流程圖，按一次就全部跑完，換個條件就能重複使用 | [第 13 課](tutorials/13-model-builder.md) |
 | **Python 套件** | 用程式呼叫 RustGIS 的工具，一次處理大量資料；在 Google Colab 上執行，不用安裝 | [第 14 課](tutorials/14-python.md) |
-| **網格與地形** | 數值地形模型的分層設色、暈渲、坡度、坡向；立體地形、高度誇大、地形剖塊圖 | [第 10 課](tutorials/10-terrain.md)、[第 11 課](tutorials/11-3d-terrain.md) |
+| **網格與地形** | 數值地形模型的分層設色、暈渲、坡度、坡向；立體地形、高度誇大、地形剖塊圖；地形剖面圖 | [第 10 課](tutorials/10-terrain.md)、[第 11 課](tutorials/11-3d-terrain.md)、[第 15 課](tutorials/15-profile.md) |
 | **時間滑桿** | 讓有日期的資料隨時間播放，看出事件在什麼時候、哪裡發生 | [第 12 課](tutorials/12-time-slider.md) |
 | **線上圖資** | 加入 WMTS、WMS 等圖資服務，例如國土測繪中心的電子地圖和正射影像 | [第 9 課](tutorials/09-wmts.md) |
 | **圖面配置與輸出** | 加上標題、圖例、比例尺、指北標，匯出 PNG 或 PDF | [第 6 課](tutorials/06-export-map.md) |
@@ -61,7 +61,7 @@ RustGIS 還有 3D 地球、AI 助理等功能，本站之後會陸續介紹。�
 | 學習階段 | 課綱學習內容 | 可以搭配的課 |
 |---|---|---|
 | 國中 | 地 Aa-Ⅳ-1 全球經緯度座標系統 | [第 2 課](tutorials/02-load-boundaries.md)：經緯度和坐標系統；[第 8 課](tutorials/08-points.md)：用經緯度把地點畫到地圖上 |
-| 國中 | 地 Ab-Ⅳ-2 臺灣主要地形的分布與特色 | [第 10 課](tutorials/10-terrain.md)、[第 11 課](tutorials/11-3d-terrain.md)：玉山、阿里山一帶的地形與立體地形 |
+| 國中 | 地 Ab-Ⅳ-2 臺灣主要地形的分布與特色 | [第 10 課](tutorials/10-terrain.md)、[第 11 課](tutorials/11-3d-terrain.md)：玉山、阿里山一帶的地形與立體地形；[第 15 課](tutorials/15-profile.md)：地形剖面圖與橫斷面 |
 | 國中 | 地 Ad-Ⅳ-1 臺灣的人口成長與分布 | [第 7 課](tutorials/07-choropleth.md)：各鄉鎮市區的人口密度 |
 | 國中 | 地 Ab-Ⅳ-4 問題探究：土地利用或地形災害與環境倫理 | [第 10 課](tutorials/10-terrain.md)：山坡地的坡度與開發限制；[第 12 課](tutorials/12-time-slider.md)：臺灣的地震在哪裡、什麼時候特別多 |
 | 高中必修 | 地 Ab-Ⅴ-2 地理資訊系統的功能 | [第 3 課](tutorials/03-attribute-table.md)～[第 5 課](tutorials/05-buffer.md)：查詢、套疊、環域 |
@@ -109,7 +109,7 @@ RustGIS 的特色是**網頁版和桌面版是同一套程式**：在學校用�
 
 - **[進階教學](tutorials/advanced.md)**
 
-    人口密度圖、捷運出入口統計、國土測繪中心電子地圖、玉山地形分析、3D 立體地形、地震時間滑桿、模型設計器、Python 批次分析。
+    人口密度圖、捷運出入口統計、國土測繪中心電子地圖、玉山地形分析、3D 立體地形、地震時間滑桿、模型設計器、Python 批次分析、地形剖面圖。
 
 - **[臺灣範例資料](data/index.md)**
 

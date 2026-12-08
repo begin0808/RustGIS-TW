@@ -35,6 +35,7 @@ RustGIS 是一套免費、開放原始碼的地理資訊系統（GIS），打開
 | [12. 時間滑桿](https://begin0808.github.io/RustGIS-TW/tutorials/12-time-slider/) | 臺灣十年來的地震、比例型符號、依年和月播放 |
 | [13. 模型設計器](https://begin0808.github.io/RustGIS-TW/tutorials/13-model-builder/) | 把環域分析串成流程，換個縣市就能重複使用 |
 | [14. Python 套件](https://begin0808.github.io/RustGIS-TW/tutorials/14-python/) | 在 Google Colab 用 Python 一次分析 22 個縣市（[筆記本](docs/notebooks/14-python.ipynb)） |
+| [15. 地形剖面圖](https://begin0808.github.io/RustGIS-TW/tutorials/15-profile/) | 塔塔加到玉山主峰的直線與步道剖面、橫斷面、上升與下降 |
 
 ### 參考資料
 
@@ -44,7 +45,7 @@ RustGIS 是一套免費、開放原始碼的地理資訊系統（GIS），打開
 
 ## 特色
 
-- **免安裝**：第 1～13 課都在 [RustGIS 網頁版](https://web.rustgis.app)完成，第 14 課在 Google Colab 執行，學校電腦教室不用申請安裝軟體。
+- **免安裝**：第 1～13 課和第 15 課都在 [RustGIS 網頁版](https://web.rustgis.app)完成，第 14 課在 Google Colab 執行，學校電腦教室不用申請安裝軟體。
 - **臺灣的資料**：用政府資料開放平臺、國土測繪中心的開放資料，例如縣市界、鄉鎮人口、捷運出入口、20 公尺數值地形模型，以及美國地質調查所（USGS）的臺灣地震目錄。
 - **對照 108 課綱**：首頁列出國中、高中地理科可以搭配的學習內容，包含高中選修「空間資訊科技」。
 - **實際操作驗證**：每一課的步驟都在網頁版實際做過，課文裡的數字也用原始資料重新算過。

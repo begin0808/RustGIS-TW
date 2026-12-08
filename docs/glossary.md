@@ -41,6 +41,8 @@ RustGIS 的繁體中文介面依國家教育研究院樂詞網的「地理資訊
 | 地形 | Terrain |
 | 垂直誇大（高度誇大） | Vertical Exaggeration |
 | 地形剖塊圖 | Block Diagram |
+| 剖面（地形剖面圖） | Profile |
+| 橫斷面 | Cross Section |
 | 方位角（地圖畫面朝向） | Bearing |
 | 俯仰角 | Pitch |
 | 正射影像 | Orthophoto |
