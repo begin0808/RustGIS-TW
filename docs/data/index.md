@@ -20,6 +20,7 @@
 |---|---|---|---|---|
 | 臺北捷運車站出入口座標 | 臺北大眾捷運股份有限公司 | CSV（Big5，需轉 UTF-8） | 第 8 課 | [政府資料開放平臺 128428](https://data.gov.tw/dataset/128428) |
 | 臺灣附近的地震（2016～2025 年，規模 4.5 以上，789 筆） | 美國地質調查所（USGS） | CSV（UTF-8） | 第 12 課 | [本站範例檔](files/taiwan-earthquakes-2016-2025.csv)，整理自 [USGS 地震目錄](https://earthquake.usgs.gov/earthquakes/search/)（公共領域） |
+| 臺南市登革熱本土病例（2015 年，22,721 筆） | 衛生福利部疾病管制署 | CSV（UTF-8） | 第 16 課 | [本站範例檔](files/tainan-dengue-2015.csv)，整理自[政府資料開放平臺 21025](https://data.gov.tw/dataset/21025) |
 | 玉山主峰步道（塔塔加登山口 → 排雲山莊 → 玉山主峰） | OpenStreetMap 貢獻者 | GeoJSON（線） | 第 15 課 | [本站範例檔](files/yushan-trail.geojson)，整理自 [OpenStreetMap](https://www.openstreetmap.org/copyright)（ODbL） |
 | 玉山一帶的 7 個地點（登山口、山峰、山屋、祝山觀日出平台） | OpenStreetMap 貢獻者 | GeoJSON（點） | 第 15 課 | [本站範例檔](files/yushan-places.geojson)，整理自 [OpenStreetMap](https://www.openstreetmap.org/copyright)（ODbL） |
 
