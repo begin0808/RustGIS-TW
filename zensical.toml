@@ -41,6 +41,7 @@ nav = [
     "tutorials/15-profile.md",
     "tutorials/16-heat-map.md",
     "tutorials/17-layout-wizard.md",
+    "tutorials/18-relief-presets.md",
   ] },
   { "臺灣範例資料" = "data/index.md" },
   { "參考資料" = [

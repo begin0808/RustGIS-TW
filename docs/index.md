@@ -47,7 +47,7 @@
 | **空間分析** | 環域、融合、裁切、交集、範圍內彙總、連結欄位，還有 1,000 多個進階工具 | [第 5 課](tutorials/05-buffer.md)、[第 8 課](tutorials/08-points.md) |
 | **模型設計器** | 把好幾個分析工具連成流程圖，按一次就全部跑完，換個條件就能重複使用 | [第 13 課](tutorials/13-model-builder.md) |
 | **Python 套件** | 用程式呼叫 RustGIS 的工具，一次處理大量資料；在 Google Colab 上執行，不用安裝 | [第 14 課](tutorials/14-python.md) |
-| **網格與地形** | 數值地形模型的分層設色、暈渲、坡度、坡向；立體地形、高度誇大、地形剖塊圖；地形剖面圖 | [第 10 課](tutorials/10-terrain.md)、[第 11 課](tutorials/11-3d-terrain.md)、[第 15 課](tutorials/15-profile.md) |
+| **網格與地形** | 數值地形模型的分層設色、暈渲、坡度、坡向；立體地形、高度誇大、地形剖塊圖；地形剖面圖；暈渲預設與紋理暈渲 | [第 10 課](tutorials/10-terrain.md)、[第 11 課](tutorials/11-3d-terrain.md)、[第 15 課](tutorials/15-profile.md)、[第 18 課](tutorials/18-relief-presets.md) |
 | **時間滑桿** | 讓有日期的資料隨時間播放，看出事件在什麼時候、哪裡發生 | [第 12 課](tutorials/12-time-slider.md)、[第 16 課](tutorials/16-heat-map.md) |
 | **熱度圖與聚合** | 點太多、互相蓋住時，畫成熱度圖，或數進六邊形、正方形的格子裡，看出哪裡最密集 | [第 16 課](tutorials/16-heat-map.md) |
 | **線上圖資** | 加入 WMTS、WMS 等圖資服務，例如國土測繪中心的電子地圖和正射影像 | [第 9 課](tutorials/09-wmts.md) |
@@ -62,12 +62,12 @@ RustGIS 還有 3D 地球、AI 助理等功能，本站之後會陸續介紹。�
 | 學習階段 | 課綱學習內容 | 可以搭配的課 |
 |---|---|---|
 | 國中 | 地 Aa-Ⅳ-1 全球經緯度座標系統 | [第 2 課](tutorials/02-load-boundaries.md)：經緯度和坐標系統；[第 8 課](tutorials/08-points.md)：用經緯度把地點畫到地圖上 |
-| 國中 | 地 Ab-Ⅳ-2 臺灣主要地形的分布與特色 | [第 10 課](tutorials/10-terrain.md)、[第 11 課](tutorials/11-3d-terrain.md)：玉山、阿里山一帶的地形與立體地形；[第 15 課](tutorials/15-profile.md)：地形剖面圖與橫斷面 |
+| 國中 | 地 Ab-Ⅳ-2 臺灣主要地形的分布與特色 | [第 10 課](tutorials/10-terrain.md)、[第 11 課](tutorials/11-3d-terrain.md)：玉山、阿里山一帶的地形與立體地形；[第 15 課](tutorials/15-profile.md)：地形剖面圖與橫斷面；[第 18 課](tutorials/18-relief-presets.md)：太魯閣的高山、峽谷、斷崖海岸和沖積平原 |
 | 國中 | 地 Ad-Ⅳ-1 臺灣的人口成長與分布 | [第 7 課](tutorials/07-choropleth.md)：各鄉鎮市區的人口密度 |
 | 國中 | 地 Ab-Ⅳ-4 問題探究：土地利用或地形災害與環境倫理 | [第 10 課](tutorials/10-terrain.md)：山坡地的坡度與開發限制；[第 12 課](tutorials/12-time-slider.md)：臺灣的地震在哪裡、什麼時候特別多 |
 | 高中必修 | 地 Ab-Ⅴ-2 地理資訊系統的功能 | [第 3 課](tutorials/03-attribute-table.md)～[第 5 課](tutorials/05-buffer.md)：查詢、套疊、環域 |
 | 高中必修 | 地 Ac-Ⅴ-1 地圖本質與要素、地 Ac-Ⅴ-2 地圖種類及其用途 | [第 6 課](tutorials/06-export-map.md)：標題、圖例、比例尺、指北標；[第 17 課](tutorials/17-layout-wizard.md)：用不同的版面樣式做主題地圖 |
-| 高中必修 | 地 Bb-Ⅴ-1 地形營力 | [第 12 課](tutorials/12-time-slider.md)：板塊交界與地震分布 |
+| 高中必修 | 地 Bb-Ⅴ-1 地形營力 | [第 12 課](tutorials/12-time-slider.md)：板塊交界與地震分布；[第 18 課](tutorials/18-relief-presets.md)：用紋理暈渲看立霧溪切出的峽谷和水系 |
 | 高中選修「空間資訊科技」 | 地 Ea-Ⅴ-2 網路圖資服務平台 | [第 9 課](tutorials/09-wmts.md)：國土測繪中心的 WMTS |
 | 高中選修「空間資訊科技」 | 地 Eb-Ⅴ-2 空間資料的分析 | [第 7 課](tutorials/07-choropleth.md)、[第 8 課](tutorials/08-points.md)；[第 13 課](tutorials/13-model-builder.md)：把分析步驟串成可以重複使用的流程；[第 14 課](tutorials/14-python.md)：用程式一次分析 22 個縣市；[第 16 課](tutorials/16-heat-map.md)：用熱度圖找出病例最密集的地方 |
 | 高中選修「空間資訊科技」 | 地 Eb-Ⅴ-5 問題探究：針對特定地理議題繪製主題地圖，進行議題討論 | [第 7 課](tutorials/07-choropleth.md)、[第 8 課](tutorials/08-points.md)：做出主題地圖，再討論分級法和統計結果 |
@@ -110,7 +110,7 @@ RustGIS 的特色是**網頁版和桌面版是同一套程式**：在學校用�
 
 - **[進階教學](tutorials/advanced.md)**
 
-    人口密度圖、捷運出入口統計、國土測繪中心電子地圖、玉山地形分析、3D 立體地形、地震時間滑桿、模型設計器、Python 批次分析、地形剖面圖、登革熱熱度圖、圖面配置精靈。
+    人口密度圖、捷運出入口統計、國土測繪中心電子地圖、玉山地形分析、3D 立體地形、地震時間滑桿、模型設計器、Python 批次分析、地形剖面圖、登革熱熱度圖、圖面配置精靈、太魯閣暈渲與紋理暈渲。
 
 - **[臺灣範例資料](data/index.md)**
 
