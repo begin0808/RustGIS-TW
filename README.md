@@ -37,7 +37,7 @@ RustGIS 是一套免費、開放原始碼的地理資訊系統（GIS），打開
 | [14. Python 套件](https://begin0808.github.io/RustGIS-TW/tutorials/14-python/) | 在 Google Colab 用 Python 一次分析 22 個縣市（[筆記本](docs/notebooks/14-python.ipynb)） |
 | [15. 地形剖面圖](https://begin0808.github.io/RustGIS-TW/tutorials/15-profile/) | 塔塔加到玉山主峰的直線與步道剖面、橫斷面、上升與下降 |
 | [16. 熱度圖](https://begin0808.github.io/RustGIS-TW/tutorials/16-heat-map/) | 2015 年臺南登革熱病例的熱度圖、固定最大值、逐月擴散、六邊形聚合 |
-| [17. 圖面配置精靈](https://begin0808.github.io/RustGIS-TW/tutorials/17-layout-wizard/) | 用精靈把熱度圖排成 A4 出版地圖：版面樣式、重點數字、插入統計值、中文資料來源 |
+| [17. 圖面配置精靈](https://begin0808.github.io/RustGIS-TW/tutorials/17-layout-wizard/) | 用精靈把熱度圖排成 A4 出版地圖：版面樣式、關鍵數字、插入統計量、中文資料來源 |
 | [18. 暈渲預設與紋理暈渲](https://begin0808.github.io/RustGIS-TW/tutorials/18-relief-presets/) | 太魯閣與清水斷崖的地形：6 種暈渲預設、投射陰影、天空可見度、儲存預設、紋理暈渲 |
 
 ### 參考資料
