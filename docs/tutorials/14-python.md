@@ -185,6 +185,11 @@ df
 
 ### 結果
 
+!!! note "粉紅色的英文警告"
+    從 RustGIS 0.12 版起，執行這一格時，結果上方會出現一段粉紅色的英文警告，開頭是 `ChangedWarning: Simplify: 5 polygon feature(s) that were valid are now invalid`。意思是：簡化後，有 5 個縣市的邊界變得不合規則（例如邊界自己交叉）。
+
+    簡化本來就不保證邊界維持合規，這裡只是用簡化後的形狀來判斷「10 公里內碰不碰得到」，不影響結果：我們用原始邊界驗算過，22 個縣市的答案完全一樣。正式的分析如果需要合規的形狀，可以照警告的建議，用 **修復幾何**（Repair Geometry）處理，或把 `tolerance` 調小。
+
 在 Colab 執行的結果：
 
 ![Colab 上的結果表格，花了 1.2 秒](../images/14-colab-table.webp)
@@ -278,6 +283,15 @@ pip install rustgis
 ```
 
 Windows 和 macOS 已經有中文字型，不用另外安裝。筆記本裡第 1 格的 `apt-get` 只適用 Colab（Linux），在自己的電腦上執行時跳過那一行。
+
+想要像影片那樣用 **Jupyter Notebook** 開啟這份筆記本，可以一起安裝 `notebook`，再從[下載的筆記本檔案](../notebooks/14-python.ipynb)所在的資料夾啟動：
+
+```
+pip install rustgis notebook pandas
+jupyter notebook
+```
+
+瀏覽器會打開 Jupyter，點 `14-python.ipynb` 就能從上往下執行，操作方式和 Colab 一樣。
 
 ## 小結
 
